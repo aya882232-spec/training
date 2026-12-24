@@ -1,0 +1,1 @@
+print("salamo alaikom")
